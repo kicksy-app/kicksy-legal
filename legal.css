@@ -1,0 +1,13 @@
+:root { color-scheme: dark; }
+body {
+  margin: 0;
+  background: #0B2416;
+  color: #F3F0E9;
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { font-weight: 600; letter-spacing: -0.02em; color: #A8D0B3; }
+h2 { font-size: 20px; margin-top: 2rem; color: #D2FBDD; }
+a { color: #FF6B2B; }
+p, li { color: #B5CCB9; }
+.muted { color: #5A7F67; }
